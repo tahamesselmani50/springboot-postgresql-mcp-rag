@@ -1,0 +1,8 @@
+Livraison par ville.
+La livraison est effectuée sous 48 heures pour Tunis et Sfax.
+
+Frais de livraison.
+Les frais de livraison sont de 7 dinars.
+
+Livraison gratuite.
+La livraison est gratuite à partir de 300 dinars de commande.
